@@ -75,4 +75,4 @@ The two clients never call each other. Both talk to the same Supabase project, s
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/talat-ozdemir/) · [talat.developer00@gmail.com](mailto:talat.developer00@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/talat-%C3%B6zdemir/) · [talat.developer00@gmail.com](mailto:talat.developer00@gmail.com)
